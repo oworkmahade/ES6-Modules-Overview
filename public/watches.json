@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Apple Watch Series 9",
+    "price": 399,
+    "brand": "Apple",
+    "features": ["Heart Rate", "GPS", "Always-On Display"],
+    "image": "https://example.com/apple9.png"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy Watch 6",
+    "price": 349,
+    "brand": "Samsung",
+    "features": ["Sleep Tracking", "ECG", "Fitness Coaching"],
+    "image": "https://example.com/samsung6.png"
+  },
+  {
+    "id": 3,
+    "name": "Amazfit GTR 4",
+    "price": 199,
+    "brand": "Amazfit",
+    "features": ["SpO2", "150+ Sports Modes", "Strong Battery"],
+    "image": "https://example.com/amazfit4.png"
+  },
+  {
+    "id": 4,
+    "name": "Fitbit Versa 4",
+    "price": 229,
+    "brand": "Fitbit",
+    "features": ["Stress Management", "Daily Readiness", "GPS"],
+    "image": "https://example.com/versa4.png"
+  },
+  {
+    "id": 5,
+    "name": "Huawei Watch GT 4",
+    "price": 249,
+    "brand": "Huawei",
+    "features": ["Long Battery Life", "AI Fitness Coach", "SpO2"],
+    "image": "https://example.com/huawei4.png"
+  }
+]

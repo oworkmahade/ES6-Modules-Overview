@@ -8,4 +8,8 @@ const multiply = (first, second) => {
   return first * second;
 };
 
-export { add, multiply };
+const divideFirstNumberBySecondNumber = (first, second) => {
+  return first / second;
+};
+
+export { add, multiply, divideFirstNumberBySecondNumber };
